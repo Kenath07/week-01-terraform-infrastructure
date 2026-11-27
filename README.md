@@ -30,7 +30,7 @@ The project focuses on reusable Terraform configuration, storage security, infra
 
 
 
-\*\*Note:\*\* This project was tested using a local AWS emulator. It is not a deployment to a real AWS account.
+**Note:** This project was tested using a local AWS emulator. It is not a deployment to a real AWS account.
 
 
 
@@ -38,19 +38,19 @@ The project focuses on reusable Terraform configuration, storage security, infra
 
 
 
-\- Provision an S3-compatible bucket using Terraform.
+- Provision an S3-compatible bucket using Terraform.
 
-\- Enable bucket versioning.
+- Enable bucket versioning.
 
-\- Configure AES256 server-side encryption.
+- Configure AES256 server-side encryption.
 
-\- Block public access to the bucket.
+- Block public access to the bucket.
 
-\- Use Terraform variables for reusable configuration.
+- Use Terraform variables for reusable configuration.
 
-\- Validate infrastructure using Terraform CLI.
+- Validate infrastructure using Terraform CLI.
 
-\- Verify security configurations using AWS CLI.
+- Verify security configurations using AWS CLI.
 
 
 
@@ -58,7 +58,7 @@ The project focuses on reusable Terraform configuration, storage security, infra
 
 
 
-See \[architecture.md](./architecture.md) for the architecture diagram.
+See [architecture.md](./architecture.md) for the architecture diagram.
 
 
 
@@ -78,7 +78,7 @@ See \[architecture.md](./architecture.md) for the architecture diagram.
 
 | AWS CLI | Infrastructure verification |
 
-| Git \& GitHub | Version control |
+| Git & GitHub | Version control |
 
 
 
@@ -112,29 +112,18 @@ See \[architecture.md](./architecture.md) for the architecture diagram.
 
 ```text
 
-week-01-terraform-infrastructure/
-
-â”œâ”€â”€ bootstrap/
-
-â”‚   â”œâ”€â”€ main.tf
-
-â”‚   â”œâ”€â”€ variables.tf
-
-â”‚   â””â”€â”€ .terraform.lock.hcl
-
-â”œâ”€â”€ evidence/
-
-â”‚   â”œâ”€â”€ versioning.json
-
-â”‚   â”œâ”€â”€ encryption.json
-
-â”‚   â””â”€â”€ public-access-block.json
-
-â”œâ”€â”€ architecture.md
-
-â”œâ”€â”€ .gitignore
-
-â””â”€â”€ README.md
+week-01-terraform/
++-- bootstrap/
+|   +-- main.tf
+|   +-- variables.tf
+|   +-- .terraform.lock.hcl
++-- evidence/
+|   +-- versioning.json
+|   +-- encryption.json
+|   +-- public-access-block.json
++-- architecture.md
++-- .gitignore
++-- README.md
 
 ```
 
@@ -164,11 +153,11 @@ Result:
 
 
 
-\- Terraform formatting completed.
+- Terraform formatting completed.
 
-\- Configuration validation passed.
+- Configuration validation passed.
 
-\- Terraform plan reported no infrastructure changes.
+- Terraform plan reported no infrastructure changes.
 
 
 
@@ -212,13 +201,13 @@ Raw JSON results are available in the `evidence/` directory.
 
 
 
-\- Terraform
+- Terraform
 
-\- AWS CLI
+- AWS CLI
 
-\- Docker
+- Docker
 
-\- Floci local emulator
+- Floci local emulator
 
 
 
@@ -226,19 +215,19 @@ Raw JSON results are available in the `evidence/` directory.
 
 
 
-1\. Start the Floci local emulator.
+1. Start the Floci local emulator.
 
-2\. Configure the AWS CLI to use the local endpoint.
+2. Configure the AWS CLI to use the local endpoint.
 
-3\. Navigate to the Terraform configuration directory.
+3. Navigate to the Terraform configuration directory.
 
 
 
 ```powershell
 
-$env:AWS\_ENDPOINT\_URL = "http://localhost:4566"
+$env:AWS_ENDPOINT_URL = "http://localhost:4566"
 
-Set-Location .\\bootstrap
+Set-Location .\bootstrap
 
 terraform init
 
@@ -260,15 +249,15 @@ Review the plan before applying any changes.
 
 
 
-\- S3 bucket versioning is enabled.
+- S3 bucket versioning is enabled.
 
-\- Server-side encryption uses AES256.
+- Server-side encryption uses AES256.
 
-\- All four S3 public access block settings are enabled.
+- All four S3 public access block settings are enabled.
 
-\- Terraform state files are excluded from Git using `.gitignore`.
+- Terraform state files are excluded from Git using `.gitignore`.
 
-\- Test credentials are used only for local emulator access.
+- Test credentials are used only for local emulator access.
 
 
 
@@ -276,11 +265,11 @@ Review the plan before applying any changes.
 
 
 
-\- Tested locally using Floci.
+- Tested locally using Floci.
 
-\- No real AWS infrastructure was provisioned.
+- No real AWS infrastructure was provisioned.
 
-\- Real AWS deployment, IAM policies, and production access controls are outside the scope of this project.
+- Real AWS deployment, IAM policies, and production access controls are outside the scope of this project.
 
 
 
@@ -288,11 +277,16 @@ Review the plan before applying any changes.
 
 
 
-\*\*Kenath\*\*
+**Kenath**
 
 
 
-GitHub: \[@Kenath07](https://github.com/Kenath07)
+GitHub: [@Kenath07](https://github.com/Kenath07)
+
+
+
+
+
 
 
 
